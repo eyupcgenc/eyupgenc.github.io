@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eyüp Genç | IT System Specialist</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="matrixCanvas"></canvas>
+
+    <nav class="navbar fade-in">
+        <div class="logo">
+            <span class="bracket">{</span>
+            Eyüp
+            <span class="dot">.</span>
+            Genç
+            <span class="bracket">}</span>
+        </div>
+        
+        <div class="nav-links">
+            <a href="#about">Hakkımda</a>
+            <a href="#experience">Deneyim</a>
+            <a href="#footer-contact">İletişim</a>
+        </div>
+
+        <div class="mode-switch-container">
+            <span class="label-hr">Pro</span>
+            <label class="switch">
+                <input type="checkbox" id="modeToggle">
+                <span class="slider"></span>
+            </label>
+            <span class="label-geek">Root</span>
+        </div>
+    </nav>
+
+    <header class="hero-section fade-in-up">
+        <div class="hero-content">
+            <h1 id="mainTitle" class="gradient-text">Eyüp Genç</h1>
+            <h2 id="subTitle">IT System Specialist</h2>
+            
+            <div class="cta-group">
+                <button onclick="window.print()" class="btn download-btn">
+                    <i class="fa-solid fa-print"></i> PDF / Yazdır
+                </button>
+                
+                <a href="#footer-contact" class="btn primary-btn">
+                    <i class="fa-solid fa-envelope"></i> Bana Ulaşın
+                </a>
+            </div>
+        </div>
+
+        <div class="terminal-wrapper">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="buttons"><span class="close"></span><span class="minimize"></span><span class="maximize"></span></div>
+                    <div class="title">root@server-01:~</div>
+                </div>
+                <div class="terminal-body" id="terminalContent">
+                    </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        
+        <section id="about" class="section-block fade-in-up delay-1">
+            <h3 class="section-heading"><i class="fa-solid fa-fingerprint"></i> Profesyonel Özet</h3>
+            <div class="card bio-card">
+                <p class="bio-text">
+                    2018’de <strong>BASF Türk Kimya</strong>’da yaptığım staj ile bilişim sektörüne ilk adımımı attım ve donanım/ağ sistemleri konusunda güçlü bir temel kazandım. 
+                    Ardından yazılım destek rolünde deneyim edinerek hem donanım hem yazılım tarafında sağlam bir altyapı oluşturdum.
+                </p>
+                <p class="bio-text">
+                    Bugün <strong>Porland Porselen</strong>’de IT Uzmanı olarak kurumsal IT altyapısının yönetimi, sistem güvenliği, ağ yapılandırmaları ve veri yedekleme süreçlerinde aktif rol alıyorum.
+                </p>
+                <div class="bio-highlight">
+                    <i class="fa-solid fa-quote-left" style="color: var(--accent); margin-right: 8px;"></i>
+                    Çözüm odaklı yaklaşımım ve sürekli öğrenme isteğimle iş süreçlerini daha güvenli, verimli ve sürdürülebilir hale getirmeyi hedefliyorum.
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section-block fade-in-up delay-1">
+            <h3 class="section-heading"><i class="fa-solid fa-briefcase"></i> Operasyonel Deneyim</h3>
+            <div class="timeline">
+                
+                <div class="card job-card">
+                    <div class="card-header">
+                        <div><h4>IT Specialist</h4><span class="company">PORLAND</span></div>
+                        <span class="date-badge">Temmuz 2025 - Devam Ediyor | Dilovası, Kocaeli</span>
+                    </div>
+                    <ul class="job-list">
+                        <li><i class="fa-solid fa-network-wired"></i> Kurumsal IT altyapısının planlanması, kurulumu ve yönetimi süreçlerini yürüterek sistemlerin kesintisiz, güvenli ve verimli çalışmasını sağladım.</li>
+                        <li><i class="fa-solid fa-shield-virus"></i> <strong>Kaspersky Security Center (KSC)</strong> yönetim sunucusu üzerinden tüm uç nokta güvenliğini, politika yönetimini ve tehdit analizlerini merkezi olarak yönetiyorum.</li>
+                        <li><i class="fa-solid fa-headset"></i> Son kullanıcılara donanım, yazılım ve ağ konularında kapsamlı teknik destek sundum; SLA standartlarına uygun çözümler ürettim.</li>
+                        <li><i class="fa-solid fa-wifi"></i> LAN, WAN ve kablosuz ağ altyapılarını yapılandırdım, ağ trafiğini izleyerek performans optimizasyonunu gerçekleştirdim.</li>
+                        <li><i class="fa-solid fa-server"></i> Sunucu, depolama ve sanallaştırma (VMware, Hyper-V) ortamlarını yöneterek sistem sürekliliğini güvence altına aldım.</li>
+                        <li><i class="fa-solid fa-database"></i> Veri yedekleme, felaket kurtarma (Disaster Recovery) prosedürlerini uygulayarak veri güvenliğini en üst seviyede tuttum.</li>
+                        <li><i class="fa-solid fa-barcode"></i> Yazılım ve donanım envanter takibini gerçekleştirdim ve lisans süreçlerini yöneterek kaynak verimliliğini artırdım.</li>
+                        <li><i class="fa-solid fa-rocket"></i> Yeni teknolojileri analiz edip kurumun dijital dönüşümüne değer katan çözümleri uygulamaya aldım.</li>
+                    </ul>
+                </div>
+
+                <div class="card job-card">
+                    <div class="card-header">
+                        <div><h4>IT Specialist Assistant</h4><span class="company">Dulda Acrylic</span></div>
+                        <span class="date-badge">Eylül 2024 - Mayıs 2025 | Dilovası, Kocaeli</span>
+                    </div>
+                    <ul class="job-list">
+                        <li><i class="fa-solid fa-gear"></i> Şirket içi IT süreçlerini yöneterek yazılım ve donanım kaynaklı teknik sorunların çözümünü sağladım ve temel sistem kontrollerini yürüttüm.</li>
+                        <li><i class="fa-solid fa-cart-shopping"></i> E-ticaret operasyonlarında ürün girişleri, sipariş yönetimi ve sistem takibi süreçlerine destek verdim.</li>
+                        <li><i class="fa-solid fa-diagram-project"></i> Teknik altyapının sağlıklı işlemesini sağlarken dijital iş akışlarının sürdürülebilirliğinde aktif rol üstlendim.</li>
+                    </ul>
+                </div>
+
+                <div class="card job-card">
+                    <div class="card-header">
+                        <div><h4>Software Support Person</h4><span class="company">robotPOS Otomasyon</span></div>
+                        <span class="date-badge">Temmuz 2022 - Kasım 2022 | Maltepe, İstanbul</span>
+                    </div>
+                    <ul class="job-list">
+                        <li><i class="fa-solid fa-database"></i> Satış sonrası süreçte yazılım ve donanım kaynaklı teknik sorunlara destek sağladım; SQL tabanlı veri yönetimi ve sistem bakımı süreçlerini yürüttüm.</li>
+                        <li><i class="fa-solid fa-magnifying-glass-chart"></i> Müşteri veritabanlarını analiz ederek olası hataları tespit ettim ve etkili çözüm önerileri geliştirdim.</li>
+                        <li><i class="fa-solid fa-bug"></i> Veri sorgulama ve analiz yöntemlerini kullanarak teknik sorunları hızlı bir şekilde çözüme kavuşturdum.</li>
+                    </ul>
+                </div>
+
+                <div class="card job-card">
+                    <div class="card-header">
+                        <div><h4>Assistant Chief</h4><span class="company">OPPO</span></div>
+                        <span class="date-badge">Mart 2021 - Mayıs 2022 | Tuzla, İstanbul</span>
+                    </div>
+                    <ul class="job-list">
+                        <li><i class="fa-solid fa-users-gear"></i> Şirketin Türkiye'deki ilk fabrikasının kurulum sürecinde kurucu ekip üyesi ve şef yardımcısı olarak görev alarak operasyonel süreçlerin inşasına liderlik ettim.</li>
+                        <li><i class="fa-solid fa-list-check"></i> Fabrika operasyonlarının düzenli ve verimli işlemesi için süreç yönetimini sağladım.</li>
+                        <li><i class="fa-solid fa-chalkboard-user"></i> Yeni işe başlayan çalışanların eğitimi, oryantasyonu ve saha içi yönlendirmesi sorumluluğunu üstlendim.</li>
+                    </ul>
+                </div>
+
+                <div class="card job-card">
+                    <div class="card-header">
+                        <div><h4>IT Intern</h4><span class="company">BASF</span></div>
+                        <span class="date-badge">Eylül 2018 - Haziran 2019 | Ataşehir, İstanbul</span>
+                    </div>
+                    <ul class="job-list">
+                        <li><i class="fa-solid fa-headset"></i> Şirket içi ve dışı kullanıcılara donanım ve ağ sistemleri konusunda teknik destek sağladım.</li>
+                        <li><i class="fa-solid fa-screwdriver-wrench"></i> Donanım altyapısının sürekliliği için periyodik bakım ve arıza giderme işlemlerini gerçekleştirdim.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section-block fade-in-up delay-2">
+            <h3 class="section-heading"><i class="fa-solid fa-server"></i> Sistem & Altyapı Yönetimi</h3>
+            <p class="section-desc" style="margin-bottom: 20px; color: var(--text-muted);">Aktif olarak yönettiğim ve kurulumunu gerçekleştirdiğim teknolojiler.</p>
+            
+            <div class="lab-grid">
+                <div class="lab-card">
+                    <div class="lab-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h4>Sunucu & Sanallaştırma</h4>
+                    <p>Fiziksel Sunucu Kurulumu & Yönetimi</p>
+                    <small>VMware ESXi / Hyper-V</small>
+                </div>
+                
+                <div class="lab-card">
+                    <div class="lab-icon"><i class="fa-solid fa-hard-drive"></i></div>
+                    <h4>Veri Depolama (NAS)</h4>
+                    <p>QNAP Sistem Yönetimi & Yedekleme</p>
+                    <small>RAID Yapılandırma / Veeam</small>
+                </div>
+
+                <div class="lab-card">
+                    <div class="lab-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <h4>Kurumsal Sistemler</h4>
+                    <p>AS400 (IBM i) & Active Directory</p>
+                    <small>Kullanıcı & Erişim Yönetimi</small>
+                </div>
+
+                <div class="lab-card">
+                    <div class="lab-icon"><i class="fa-solid fa-shield-virus"></i></div>
+                    <h4>Güvenlik Yönetimi</h4>
+                    <p>Kaspersky Security Center</p>
+                    <small>Uç Nokta (Endpoint) Güvenliği</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block fade-in-up delay-3">
+            <h3 class="section-heading"><i class="fa-solid fa-layer-group"></i> Teknik Yetkinlikler</h3>
+            <div class="skills-grid-container">
+                
+                <div class="skill-category">
+                    <h5><i class="fa-brands fa-windows"></i> Server & Sanallaştırma</h5>
+                    <div class="tags">
+                        <span>VMware ESXi</span><span>Hyper-V</span>
+                        <span>Windows Server</span><span>AS400</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h5><i class="fa-solid fa-shield-halved"></i> Network & Güvenlik</h5>
+                    <div class="tags">
+                        <span>Kaspersky Security Center</span>
+                        <span>LAN/WAN</span><span>Firewall</span>
+                        <span>Active Directory</span><span>TCP/IP</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h5><i class="fa-solid fa-hard-drive"></i> Depolama & Yedekleme</h5>
+                    <div class="tags">
+                        <span>QNAP NAS</span><span>Veeam Backup</span>
+                        <span>Disaster Recovery</span><span>RAID Yapıları</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h5><i class="fa-solid fa-database"></i> Destek & Veri</h5>
+                    <div class="tags">
+                        <span>SQL Yönetimi</span><span>Help Desk</span>
+                        <span>Donanım Onarım</span><span>Office 365</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section-block fade-in-up delay-2">
+            <h3 class="section-heading"><i class="fa-solid fa-lightbulb"></i> Problem & Çözüm</h3>
+            <div class="case-study-grid">
+                
+                <div class="case-card">
+                    <div class="case-icon red"><i class="fa-solid fa-users-gear"></i></div>
+                    <h4>Fabrika Kurulumu & Yönetim</h4>
+                    <p>OPPO Türkiye fabrikasının kuruluş aşamasında <strong>kurucu ekip üyesi</strong> olarak yer aldım; operasyonel IT süreçlerinin sıfırdan inşasına ve verimli işlemesine liderlik ettim.</p>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-icon blue"><i class="fa-solid fa-database"></i></div>
+                    <h4>SQL Veri Analizi & Çözüm</h4>
+                    <p>Müşteri veritabanlarındaki hataları tespit etmek için <strong>SQL sorguları</strong> ile derinlemesine analizler yaptım ve olası veri kayıplarını önleyen kalıcı çözüm önerileri sundum.</p>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-icon green"><i class="fa-solid fa-network-wired"></i></div>
+                    <h4>Altyapı Optimizasyonu</h4>
+                    <p>LAN/WAN ve kablosuz ağ altyapılarını yapılandırarak trafiği optimize ettim; felaket kurtarma ve yedekleme prosedürleriyle sistem sürekliliğini <strong>%99.9 oranında</strong> güvence altına aldım.</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </div>
+
+    <footer id="footer-contact" class="site-footer fade-in-up delay-3">
+        <div class="footer-content">
+            <div class="contact-simple">
+                <a href="mailto:eyup.gencc0@hotmail.com" class="footer-link">
+                    <i class="fa-solid fa-envelope"></i> eyup.gencc0@hotmail.com
+                </a>
+                <span class="separator">|</span>
+                <span class="footer-location">
+                    <i class="fa-solid fa-location-dot"></i> Tuzla / İstanbul
+                </span>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 <span class="signature">{ DesignedBy: <strong>Eyüp Genç</strong> }</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
